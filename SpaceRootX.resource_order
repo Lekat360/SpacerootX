@@ -1,0 +1,19 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
+    {"name":"Room","order":1,"path":"folders/Room.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_crewmates","order":2,"path":"objects/obj_crewmates/obj_crewmates.yy",},
+    {"name":"obj_email","order":3,"path":"objects/obj_email/obj_email.yy",},
+    {"name":"obj_notification","order":4,"path":"objects/obj_notification/obj_notification.yy",},
+    {"name":"obj_planets","order":1,"path":"objects/obj_planets/obj_planets.yy",},
+    {"name":"Menu","order":1,"path":"rooms/Menu/Menu.yy",},
+    {"name":"spr_crewmates","order":2,"path":"sprites/spr_crewmates/spr_crewmates.yy",},
+    {"name":"spr_email","order":4,"path":"sprites/spr_email/spr_email.yy",},
+    {"name":"spr_fundo_gabarito","order":1,"path":"sprites/spr_fundo_gabarito/spr_fundo_gabarito.yy",},
+    {"name":"spr_menu","order":3,"path":"sprites/spr_menu/spr_menu.yy",},
+    {"name":"spr_notification","order":5,"path":"sprites/spr_notification/spr_notification.yy",},
+    {"name":"spr_planets","order":6,"path":"sprites/spr_planets/spr_planets.yy",},
+  ],
+}
